@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeria Responsiva - Felinos</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <style>
+        /* Aplicando a cor de fundo suave escolhida para todo o site */
+        body {
+            background-color: #E1F1F2;
+        }
+
+        /* Customizando a Navbar com a cor do topo escolhida */
+        .navbar-custom {
+            background-color: #2CBBC3 !important;
+        }
+
+        /* Garantindo que os links do menu fiquem legíveis sobre o fundo azul */
+        .navbar-custom .nav-link {
+            color: #ffffff !important;
+            font-weight: 500;
+        }
+        .navbar-custom .nav-link:hover {
+            color: #d1f3f5 !important;
+        }
+        .navbar-custom .navbar-brand {
+            color: #ffffff !important;
+            font-weight: bold;
+        }
+
+        /* Customizando os botões com a cor laranja escolhida */
+        .btn-custom {
+            background-color: #FF9934 !important;
+            border-color: #FF9934 !important;
+            color: #ffffff !important;
+            font-weight: bold;
+            transition: background-color 0.2s ease;
+        }
+        /* Efeito de passar o mouse no botão (fica um pouquinho mais escuro) */
+        .btn-custom:hover {
+            background-color: #e68322 !important;
+            border-color: #e68322 !important;
+            color: #ffffff !important;
+        }
+    </style>
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+    <nav class="navbar navbar-expand-lg navbar-custom shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="#">Meus Felinos</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Início</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#galeria">Adoção</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#sobre">Sobre</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container my-5 flex-grow-1">
+        
+        <section id="galeria" class="mb-5">
+            <h2 class="text-center mb-4 text-dark fw-bold">Galeria de Felinos para Adoção</h2>
+            
+            <div class="row g-4">
+                
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="p-3 shadow rounded bg-white text-center h-100 d-flex flex-column justify-content-between">
+                        <div>
+                            <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=500&q=80" 
+                                 class="img-fluid rounded mb-3" 
+                                 alt="Gato Brincando" 
+                                 style="height: 200px; object-fit: cover; width: 100%;">
+                            <h3 class="h5 text-dark fw-bold">Comportamento Ativo</h3>
+                            <p class="text-muted small">Gatos filhotes e jovens adoram explorar o ambiente, caçar brinquedos e gastar energia.</p>
+                        </div>
+                        <button class="btn btn-custom w-100 mt-3">Quero Adotar</button>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="p-3 shadow rounded bg-white text-center h-100 d-flex flex-column justify-content-between">
+                        <div>
+                            <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=500&q=80" 
+                                 class="img-fluid rounded mb-3" 
+                                 alt="Gato e Cachorro" 
+                                 style="height: 200px; object-fit: cover; width: 100%;">
+                            <h3 class="h5 text-dark fw-bold">Socialização de Pets</h3>
+                            <p class="text-muted small">A convivência harmoniosa entre diferentes espécies enriquece o bem-estar do ambiente doméstico.</p>
+                        </div>
+                        <button class="btn btn-custom w-100 mt-3">Quero Adotar</button>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="p-3 shadow rounded bg-white text-center h-100 d-flex flex-column justify-content-between">
+                        <div>
+                            <img src="https://images.unsplash.com/photo-1533738363-b7f9aef128ce?w=500&q=80" 
+                                 class="img-fluid rounded mb-3" 
+                                 alt="Gato Descansando" 
+                                 style="height: 200px; object-fit: cover; width: 100%;">
+                            <h3 class="h5 text-dark fw-bold">Repouso e Cuidados</h3>
+                            <p class="text-muted small">Gatos adults passam boa parte do dia dormindo, exigindo locais confortáveis e seguros para o descanso.</p>
+                        </div>
+                        <button class="btn btn-custom w-100 mt-3">Quero Adotar</button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="sobre" class="p-4 bg-white rounded shadow-sm my-5 text-center">
+            <h2 class="text-dark fw-bold mb-3">Sobre a Iniciativa</h2>
+            <p class="text-muted m-0 mx-auto" style="max-width: 700px;">
+                Este site foi desenvolvido como atividade prática da disciplina de Desenvolvimento Responsivo. O objetivo é demonstrar a aplicação técnica do sistema de grids e utilitários do Bootstrap 5, unindo design fluido e usabilidade para a causa de adoção animal.
+            </p>
+            
+            <div class="mt-3">
+                <a href="https://github.com/julianasmarques/desenvolvimento-responsivo-anhanguera" target="_blank" class="btn btn-dark btn-sm shadow-sm">
+                    <i class="bi bi-github"></i> Ver Código no GitHub
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-dark text-white text-center py-3 mt-auto">
+        <p class="m-0 small">Desenvolvido com Bootstrap 5</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
